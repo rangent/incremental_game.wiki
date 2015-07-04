@@ -5,6 +5,6 @@ Create a new Internal environment from a starting point, using a simple array of
 
 Arguments: `(player.internalEnvironments{ieIndex}, [<cardinal direction string array>])`
 
-Examples:
+Examples:  
 `quickstitchInternalEnvironment(player.internalEnvironments{0},["north", "east", "southwest"]);`
 `quickstitchInternalEnvironment(getCurrentInternalLocation(),internalEnvironmentConstants["TOWN2"]);`
