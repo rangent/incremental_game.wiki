@@ -3,7 +3,8 @@
 ### Internal Environments
 **Create a new Internal environment from a starting point, using a simple array of directions to create the internal environment**
 
-Useful function: `quickstitchInternalEnvironment(internalLocation,cardinalDirectionStringArray)`
+Useful function:  
+`quickstitchInternalEnvironment(internalLocation,cardinalDirectionStringArray)`
 
 Examples:  
 * `quickstitchInternalEnvironment(player.internalEnvironments{0},["north", "east", "southwest"])`
@@ -12,7 +13,8 @@ Examples:
 ### Inventory
 **Add item(s) to a player's or location's inventory**
 
-Useful function: `addItemsToInventoryModel(inventory, genericItem, integer)`
+Useful function:  
+`addItemsToInventoryModel(inventory, genericItem, integer)`
 
 Arguments: 
 * replace `inventory` with: either `"player"`, `<number>` (an internalEnvironment index, `getCurrentInternalLocation()` is handy, or `new Location(player.currentLocation.x, player.currentLocation.y)` for the player's location in the world.
