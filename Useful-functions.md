@@ -1,16 +1,18 @@
 ## Useful functions for debugging:
 
 ### Internal Environments
-Create a new Internal environment from a starting point, using a simple array of directions to create the internal environment
+**Create a new Internal environment from a starting point, using a simple array of directions to create the internal environment**
 
-Arguments: `(player.internalEnvironments{ieIndex}, [<cardinal direction string array>])`
+Useful function: `quickstitchInternalEnvironment(internalLocation,cardinalDirectionStringArray)`
 
 Examples:  
-`quickstitchInternalEnvironment(player.internalEnvironments{0},["north", "east", "southwest"])`
-`quickstitchInternalEnvironment(getCurrentInternalLocation(),internalEnvironmentConstants["TOWN2"])`
+* `quickstitchInternalEnvironment(player.internalEnvironments{0},["north", "east", "southwest"])`
+* `quickstitchInternalEnvironment(getCurrentInternalLocation(),internalEnvironmentConstants["TOWN2"])`
 
 ### Inventory
-Add item(s) to a player's or location's inventory:
+**Add item(s) to a player's or location's inventory**
+
+Useful function: `addItemsToInventoryModel(inventory, genericItem, integer)`
 
 Arguments: 
 * replace `inventory` with: either `"player"`, `<number>` (an internalEnvironment index, `getCurrentInternalLocation()` is handy, or `new Location(player.currentLocation.x, player.currentLocation.y)` for the player's location in the world.
@@ -19,4 +21,7 @@ Arguments:
 
 Note: This list may not get updated, so see asset.js's getGenericItemAsset(item) to see the inventory-able items.
 
-`addItemsToInventoryModel(resolveInventory(inventory), getGenericItemAsset(item), quantity)`
+Examples:  
+* `addItemsToInventoryModel(resolveInventory("player"), getGenericItemAsset("Apple"), 1)`
+* `addItemsToInventoryModel(resolveInventory(0), getGenericItemAsset("Stick"), 1)`
+* `addItemsToInventoryModel(resolveInventory(new Location(player.currentLocation.x, player.currentLocation.y), getGenericItemAsset("FirewoodBundle"), 1)`
