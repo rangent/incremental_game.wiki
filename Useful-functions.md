@@ -1,6 +1,6 @@
-## Useful functions for debugging:
+# Useful functions for debugging:
 
-### Internal Environments
+## Internal Environments
 **Create a new Internal environment from a starting point, using a simple array of directions to create the internal environment**
 
 Useful function:  
@@ -10,7 +10,17 @@ Examples:
 * `quickstitchInternalEnvironment(player.internalEnvironments{0},["north", "east", "southwest"])`
 * `quickstitchInternalEnvironment(getCurrentInternalLocation(),internalEnvironmentConstants["TOWN2"])`
 
-### Inventory
+**Create a new outdoor location (not the settlement)**
+
+Start: go to another outdoor location away from town
+
+* `establishNewInternalEnvironment(player.currentLocation, false);`
+
+Then go inside and: 
+
+* `quickstitchInternalEnvironment(getCurrentInternalLocation(),internalEnvironmentSegments["WINDING_PATH"]);`
+
+## Inventory
 **Add item(s) to a player's or location's inventory**
 
 Useful function:  
