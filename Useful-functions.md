@@ -20,6 +20,12 @@ Then go inside and:
 
 * `quickstitchInternalEnvironment(getCurrentInternalLocation(),internalEnvironmentSegments["WINDING_PATH"]);`
 
+Or to get a segment that is rotated by some random angle and call it "Cave":
+
+* `quickstitchInternalEnvironment(getCurrentInternalLocation(),
+            rotateDirections(internalEnvironmentSegments["WINDING_PATH"], degreesOfRotation[rand(0,degreesOfRotation.length-1)]),
+            "Cave");`
+
 ## Inventory
 **Add item(s) to a player's or location's inventory**
 
