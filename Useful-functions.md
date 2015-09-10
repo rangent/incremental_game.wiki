@@ -1,4 +1,4 @@
-# Useful functions for debugging:
+# Useful functions for debugging (or cheating):
 
 ## Internal Environments
 **Create a new Internal environment from a starting point, using a simple array of directions to create the internal environment**
