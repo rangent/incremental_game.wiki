@@ -43,3 +43,4 @@ Examples:
 * `addItemsToInventoryModel(resolveInventory("player"), getGenericItemAsset("Apple"), 1)`
 * `addItemsToInventoryModel(resolveInventory(0), getGenericItemAsset("Stick"), 1)`
 * `addItemsToInventoryModel(resolveInventory(new Location(player.currentLocation.x, player.currentLocation.y), getGenericItemAsset("FirewoodBundle"), 1)`
+* _To immediately redraw the inventory tables:_ `drawInventoryTable();`
